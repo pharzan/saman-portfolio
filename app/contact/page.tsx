@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import { siteMetadata } from '@/data/portfolio';
+import BackButton from '@/components/BackButton';
 
 export const metadata: Metadata = {
   title: `Contact - Saman Tinati`,
@@ -10,6 +11,7 @@ export const metadata: Metadata = {
 export default function ContactPage() {
   return (
     <section className="contact-page">
+      <BackButton />
       <div className="contact-container">
         <h1>CONTACT</h1>
         <h2>GET IN TOUCH</h2>

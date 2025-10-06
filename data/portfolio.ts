@@ -60,8 +60,7 @@ export const figmaProjects: ProjectCategory = {
         'Although rooted in political discourse, Biascope is not limited to politics; it can be applied to any domain where personal bias shapes digital behavior—be it sports, animals, or philosophy.',
       ],
       images: [
-        { placeholder: 'BiasCope Avatar Interface', alt: 'BiasCope personalized avatar interface' },
-        { placeholder: 'BiasCope Heatmap Visualization', alt: 'BiasCope digital bias heatmap' },
+        { src:'/biascope.png',placeholder: 'BiasCope Avatar Interface', alt: 'BiasCope personalized avatar interface' },
       ],
     },
     {
@@ -71,7 +70,17 @@ export const figmaProjects: ProjectCategory = {
         'Anglerfish is a navigation concept designed for underlit cities like Berlin. It guides you along the brightest route home, using real-time data to avoid poorly illuminated areas. Users can also choose alternative paths—like the safest, darkest, or most entertaining—depending on their needs and mood.',
       ],
       images: [
-        { placeholder: 'Anglerfish Map Interface', alt: 'Anglerfish navigation map interface' },
+        { src: '/anglerfish.png', placeholder: 'Anglerfish Map Interface', alt: 'Anglerfish navigation map interface' },
+      ],
+    },
+        {
+      id: 'spetify',
+      title: 'Spätify',
+      description: [
+        'A ranking based guide for Spatis in Berlin, similar to the Michelin guide which is well known in the culinary industry. In the Spätify app, Spatis will be ranked based on a structured system. Spatis can promote their buisnesses and users can easily find a spati according to the criteria they are seeking.',
+      ],
+      images: [
+        { src:'/spatify.jpg',placeholder: 'BiasCope Avatar Interface', alt: 'BiasCope personalized avatar interface' },
       ],
     },
   ],
@@ -104,7 +113,7 @@ export const vectorProjects: ProjectCategory = {
         '2D designs of coat of arms for factions in a mobile game along with weapons and other components of the game.',
       ],
       images: [
-        { placeholder: 'Coat of Arms Design', alt: 'Mobile game coat of arms designs' },
+        { placeholder: 'Coat of Arms Design', alt: 'Mobile game coat of arms designs', src: '/coatofarms.png' },
       ],
     },
     {
@@ -114,7 +123,7 @@ export const vectorProjects: ProjectCategory = {
         'Logo design, along with alterations for special events and holidays. The ape mascot was used as a mascot for the website and was used across all digital platforms. A silverback version was also developed as a secondary and complimentary mascot.',
       ],
       images: [
-        { placeholder: 'Ape Mascot Logo', alt: 'Crypto website ape mascot logo' },
+        { placeholder: 'Ape Mascot Logo', alt: 'Crypto website ape mascot logo',src: '/crypto.png' },
       ],
     },
     {
@@ -124,7 +133,7 @@ export const vectorProjects: ProjectCategory = {
         'A series of 1000 rugs in the style of Pixel art, drawn one by one. The client turned the raw files into NFTs which are currently available on the blockchain.',
       ],
       images: [
-        { placeholder: 'Pixel Rug Collection Preview', alt: 'Pixel rug NFT collection' },
+        { placeholder: 'Pixel Rug Collection Preview', alt: 'Pixel rug NFT collection', src:'/pixelrug.png' },
       ],
     },
   ],
@@ -149,16 +158,17 @@ export const pixelProjects: ProjectCategory = {
     'digital illustration',
   ],
   projects: [
-    {
-      id: 'mission-bay',
-      title: 'Mission Bay Vintage map',
+      {
+      id: 'married-life',
+      title: 'Married life with Seemore and Dolles',
       description: [
-        'Delineated a modern map of Mission Bay Park in San Diego. The poster was made for print in A0 size. The style of the map was vintage/treasure. Landmarks and other notable sections were custom-illustrated.',
+        'A humorous dating book which was printed and published in New York. I would illustrate entire scenarios and concepts based on a list of words that the client wanted illustrations. The main characters were Seemore (the more stable and "right idea" boyfriend) and Dolles who is the counter example. Along with the merchandise design and the book illustrations. This project took approximately 3 months.',
       ],
       images: [
-        { placeholder: 'Mission Bay Vintage Map', alt: 'Vintage style Mission Bay Park map' },
+        { placeholder: 'Book Illustration', alt: 'Seemore and Dolles book illustrations', src:'/life.png' },
       ],
     },
+
     {
       id: 'tshirt-kaft',
       title: 'T-shirt designs for Kaft',
@@ -166,19 +176,20 @@ export const pixelProjects: ProjectCategory = {
         'Over 20 designs for a local t-shirt store with puns, funny wordplays of band names, sarcastic use of pop culture and contemporary memes. Some personal favorites consisted of Linkedin Park, Rage against the vending machine and the Sigma man.',
       ],
       images: [
-        { placeholder: 'T-shirt Design Examples', alt: 'T-shirt designs with puns and wordplay' },
+        { placeholder: 'T-shirt Design Examples', alt: 'T-shirt designs with puns and wordplay', src: '/tshirts.png' },
       ],
     },
-    {
-      id: 'married-life',
-      title: 'Married life with Seemore and Dolles',
+        {
+      id: 'mission-bay',
+      title: 'Mission Bay Vintage map',
       description: [
-        'A humorous dating book which was printed and published in New York. I would illustrate entire scenarios and concepts based on a list of words that the client wanted illustrations. The main characters were Seemore (the more stable and "right idea" boyfriend) and Dolles who is the counter example. Along with the merchandise design and the book illustrations. This project took approximately 3 months.',
+        'Delineated a modern map of Mission Bay Park in San Diego. The poster was made for print in A0 size. The style of the map was vintage/treasure. Landmarks and other notable sections were custom-illustrated.',
       ],
       images: [
-        { placeholder: 'Book Illustration', alt: 'Seemore and Dolles book illustrations' },
+        { placeholder: 'Mission Bay Vintage Map', alt: 'Vintage style Mission Bay Park map' , src:'/map.png' },
       ],
     },
+  
   ],
 };
 
