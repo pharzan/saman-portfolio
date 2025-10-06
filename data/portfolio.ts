@@ -2,7 +2,7 @@ import { ProjectCategory, SiteMetadata } from '@/types/portfolio';
 
 export const siteMetadata: SiteMetadata = {
   title: 'Saman Tinati - Portfolio',
-  description: 'UI/UX Developer and Graphic Designer portfolio showcasing Figma, Vector, and Pixel art projects',
+  description: 'UI/UX Developer and Graphic Designer portfolio showcasing Figma, Vector, and Pixel art projects, Freelance, upwork designer',
   author: 'Saman Tinati',
   url: 'https://samantinati.com',
   keywords: [
@@ -16,9 +16,11 @@ export const siteMetadata: SiteMetadata = {
     'Mobile Design',
     'Speculative Design',
     'Visual Design',
+    'Freelancer',
+    'upwork'
   ],
   social: {
-    email: 'contact@samantinati.com',
+    email: 'saman.trojan@gmail.com',
   },
 };
 

@@ -375,11 +375,30 @@ nav a:hover {
   font-size: 1.125rem;
   opacity: 0;
   max-width: 500px;
-  margin: 0 0 2.5rem 0;
+  margin: 0 0 1.5rem 0;
   line-height: 1.6;
   color: #6a6a6a;
   animation: fadeInUp 0.8s ease 1.2s forwards;
   font-weight: 500;
+}
+
+.hero-stats {
+  font-size: 1.5rem;
+  font-weight: 900;
+  color: #ff6b9d;
+  margin: 0 0 1rem 0;
+  opacity: 0;
+  animation: fadeInUp 0.8s ease 1.4s forwards;
+  text-shadow: 2px 2px 0px #ffd93d;
+  letter-spacing: 0.05em;
+}
+
+.location-text {
+  font-size: 0.875rem;
+  color: #6bcf7f;
+  font-weight: 600;
+  opacity: 0;
+  animation: fadeInUp 0.8s ease 1.6s forwards;
 }
 
 /* Circular Navigation */
@@ -1065,6 +1084,15 @@ nav a:hover {
     font-size: 0.9rem;
     padding: 0 0.5rem;
     max-width: 250px;
+  }
+
+  .hero-stats {
+    font-size: 1.1rem;
+    margin: 0 0 0.75rem 0;
+  }
+
+  .location-text {
+    font-size: 0.75rem;
   }
 
   .gradient-orb {
