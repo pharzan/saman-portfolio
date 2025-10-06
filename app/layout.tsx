@@ -22,6 +22,9 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en">
+      <head>
+        <script defer src="https://cloud.umami.is/script.js" data-website-id="31fae96a-4f5b-45d1-89ca-3a31488e0a38"></script>
+      </head>
       <body>
         {children}
       </body>

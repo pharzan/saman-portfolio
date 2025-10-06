@@ -168,7 +168,7 @@ export default function Home() {
         <div className="hero-description">
           Creating digital experiences through innovative design
         </div>
-        <div className="hero-stats">50+ Clients in 4 years</div>
+        <div className="hero-stats">50+ Clients with 4+ years experience</div>
         <div className="location-text">Based in Berlin, Germany</div>
         <div className="hero-buttons">
           <a

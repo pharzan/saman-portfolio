@@ -1,0 +1,11 @@
+{
+  "hosting": {
+    "site": "saman-tinati",
+    "public": "out",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ]
+  }
+}
