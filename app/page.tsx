@@ -136,6 +136,15 @@ export default function Home() {
         </a>
 
         <a
+          href="/movies"
+          className="nav-circle nav-circle-center"
+          title="Movies"
+        >
+          <div className="circle-icon">🎬</div>
+          <span className="circle-label">Movies</span>
+        </a>
+
+        <a
           href="/contact"
           className="nav-circle nav-circle-bottom"
           title="Contact"
@@ -161,6 +170,24 @@ export default function Home() {
         </div>
         <div className="hero-stats">50+ Clients in 4 years</div>
         <div className="location-text">Based in Berlin, Germany</div>
+        <div className="hero-buttons">
+          <a
+            href="https://www.upwork.com/freelancers/~013f0031613ba80bd1"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="upwork-link"
+          >
+            Client testimonies
+          </a>
+          <a
+            href="https://www.linkedin.com/in/samantinati/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="linkedin-link"
+          >
+            LinkedIn Profile
+          </a>
+        </div>
       </div>
     </section>
   );

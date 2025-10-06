@@ -62,7 +62,7 @@ export const figmaProjects: ProjectCategory = {
         'Although rooted in political discourse, Biascope is not limited to politics; it can be applied to any domain where personal bias shapes digital behavior—be it sports, animals, or philosophy.',
       ],
       images: [
-        { src:'/biascope.png',placeholder: 'BiasCope Avatar Interface', alt: 'BiasCope personalized avatar interface' },
+        { src: '/biascope.png', placeholder: 'BiasCope Avatar Interface', alt: 'BiasCope personalized avatar interface' },
       ],
     },
     {
@@ -75,14 +75,14 @@ export const figmaProjects: ProjectCategory = {
         { src: '/anglerfish.png', placeholder: 'Anglerfish Map Interface', alt: 'Anglerfish navigation map interface' },
       ],
     },
-        {
+    {
       id: 'spetify',
       title: 'Spätify',
       description: [
         'A ranking based guide for Spatis in Berlin, similar to the Michelin guide which is well known in the culinary industry. In the Spätify app, Spatis will be ranked based on a structured system. Spatis can promote their buisnesses and users can easily find a spati according to the criteria they are seeking.',
       ],
       images: [
-        { src:'/spatify.jpg',placeholder: 'BiasCope Avatar Interface', alt: 'BiasCope personalized avatar interface' },
+        { src: '/spatify.jpg', placeholder: 'BiasCope Avatar Interface', alt: 'BiasCope personalized avatar interface' },
       ],
     },
   ],
@@ -125,7 +125,7 @@ export const vectorProjects: ProjectCategory = {
         'Logo design, along with alterations for special events and holidays. The ape mascot was used as a mascot for the website and was used across all digital platforms. A silverback version was also developed as a secondary and complimentary mascot.',
       ],
       images: [
-        { placeholder: 'Ape Mascot Logo', alt: 'Crypto website ape mascot logo',src: '/crypto.png' },
+        { placeholder: 'Ape Mascot Logo', alt: 'Crypto website ape mascot logo', src: '/crypto.png' },
       ],
     },
     {
@@ -135,7 +135,7 @@ export const vectorProjects: ProjectCategory = {
         'A series of 1000 rugs in the style of Pixel art, drawn one by one. The client turned the raw files into NFTs which are currently available on the blockchain.',
       ],
       images: [
-        { placeholder: 'Pixel Rug Collection Preview', alt: 'Pixel rug NFT collection', src:'/pixelrug.png' },
+        { placeholder: 'Pixel Rug Collection Preview', alt: 'Pixel rug NFT collection', src: '/pixelrug.png' },
       ],
     },
   ],
@@ -160,14 +160,14 @@ export const pixelProjects: ProjectCategory = {
     'digital illustration',
   ],
   projects: [
-      {
+    {
       id: 'married-life',
       title: 'Married life with Seemore and Dolles',
       description: [
         'A humorous dating book which was printed and published in New York. I would illustrate entire scenarios and concepts based on a list of words that the client wanted illustrations. The main characters were Seemore (the more stable and "right idea" boyfriend) and Dolles who is the counter example. Along with the merchandise design and the book illustrations. This project took approximately 3 months.',
       ],
       images: [
-        { placeholder: 'Book Illustration', alt: 'Seemore and Dolles book illustrations', src:'/life.png' },
+        { placeholder: 'Book Illustration', alt: 'Seemore and Dolles book illustrations', src: '/life.png' },
       ],
     },
 
@@ -181,18 +181,67 @@ export const pixelProjects: ProjectCategory = {
         { placeholder: 'T-shirt Design Examples', alt: 'T-shirt designs with puns and wordplay', src: '/tshirts.png' },
       ],
     },
-        {
+    {
       id: 'mission-bay',
       title: 'Mission Bay Vintage map',
       description: [
         'Delineated a modern map of Mission Bay Park in San Diego. The poster was made for print in A0 size. The style of the map was vintage/treasure. Landmarks and other notable sections were custom-illustrated.',
       ],
       images: [
-        { placeholder: 'Mission Bay Vintage Map', alt: 'Vintage style Mission Bay Park map' , src:'/map.png' },
+        { placeholder: 'Mission Bay Vintage Map', alt: 'Vintage style Mission Bay Park map', src: '/map.png' },
       ],
     },
-  
+
   ],
 };
 
-export const allProjects = [figmaProjects, vectorProjects, pixelProjects];
+export const movieProjects: ProjectCategory = {
+  id: 'movies',
+  title: 'MOVIES',
+  subtitle: 'PROJECTS',
+  icon: {
+    type: 'text',
+    content: '🎬',
+  },
+  gradient: 'linear-gradient(135deg, #1a1a2e 0%, #16213e 100%)',
+  seoKeywords: [
+    'video production',
+    'cinematography',
+    'film projects',
+    'vimeo',
+    'video editing',
+    'motion design',
+  ],
+  projects: [
+    {
+      id: 'movie-title',
+      title: 'Party Pooper (2017)',
+      description: [
+        'A party is taking place in an office and a businessman is playing Russian roulette alone in his room, a colleague approaches him and joins him for the game, as they bond a friendship they both join the party.',
+      ],
+      images: [
+        {
+          src: 'https://player.vimeo.com/video/245259107?h=afc91f8eb3',
+          alt: 'Party Pooper (2017)',
+          placeholder: 'Video placeholder text'
+        }
+      ],
+    },
+      {
+      id: 'movie-title',
+      title: '30M (2017)',
+      description: [
+        'This short film is the directors recreation of an actual dialogue that took place in a bus he was on once, The dialogue is between a strange, obsessive, schizophrenic man and a young student and is mainly about the barriers of expression.',
+      ],
+      images: [
+        {
+          src: 'https://player.vimeo.com/video/245251582?h=ccf172fd48',
+          alt: '30M (2017)',
+          placeholder: 'Video placeholder text'
+        }
+      ],
+    },
+  ],
+};
+
+export const allProjects = [figmaProjects, vectorProjects, pixelProjects, movieProjects];

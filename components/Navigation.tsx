@@ -17,6 +17,9 @@ export default function Navigation() {
           <Link href="/pixel">Pixel Projects</Link>
         </li>
         <li>
+          <Link href="/movies">Movies</Link>
+        </li>
+        <li>
           <Link href="/contact">Contact</Link>
         </li>
       </ul>
