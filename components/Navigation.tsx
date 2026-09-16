@@ -8,13 +8,13 @@ export default function Navigation() {
           <Link href="/">Home</Link>
         </li>
         <li>
-          <Link href="/figma">Figma Projects</Link>
+          <Link href="/ai-videos">AI Videos</Link>
         </li>
         <li>
-          <Link href="/vector">Vector Projects</Link>
+          <Link href="/ui">UI Projects</Link>
         </li>
         <li>
-          <Link href="/pixel">Pixel Projects</Link>
+          <Link href="/graphic-design">Graphic Design</Link>
         </li>
         <li>
           <Link href="/movies">Movies</Link>

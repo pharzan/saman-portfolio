@@ -5,14 +5,19 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "start": "next start",
+    "start": "serve out",
     "export": "next build"
   },
-  "keywords": ["portfolio", "design", "ui-ux", "graphic-design"],
+  "keywords": [
+    "portfolio",
+    "design",
+    "ui-ux",
+    "graphic-design"
+  ],
   "author": "Saman Tinati",
   "license": "ISC",
   "dependencies": {
-    "next": "^15.5.4",
+    "next": "^16.3.5",
     "react": "^19.2.0",
     "react-dom": "^19.2.0"
   },
@@ -20,6 +25,7 @@
     "@types/node": "^24.6.2",
     "@types/react": "^19.2.0",
     "@types/react-dom": "^19.2.0",
+    "serve": "^14.2.5",
     "typescript": "^5.9.3"
   }
 }

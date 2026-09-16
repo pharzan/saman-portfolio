@@ -1,12 +1,15 @@
 import { ProjectCategory, SiteMetadata } from '@/types/portfolio';
 
 export const siteMetadata: SiteMetadata = {
-  title: 'Saman Tinati - Portfolio',
-  description: 'UI/UX Developer and Graphic Designer portfolio showcasing Figma, Vector, and Pixel art projects, Freelance, upwork designer',
+  title: 'Saman Tinati - Visual Designer / Storyteller',
+  description: 'Visual designer and storyteller portfolio featuring AI video, UI, graphic design, and film projects.',
   author: 'Saman Tinati',
   url: 'https://samantinati.com',
   keywords: [
-    'UI/UX Designer',
+    'Visual Designer',
+    'Storyteller',
+    'AI Video',
+    'UI Designer',
     'Graphic Designer',
     'Figma',
     'Adobe Illustrator',
@@ -24,9 +27,9 @@ export const siteMetadata: SiteMetadata = {
   },
 };
 
-export const figmaProjects: ProjectCategory = {
-  id: 'figma',
-  title: 'FIGMA',
+export const uiProjects: ProjectCategory = {
+  id: 'ui',
+  title: 'UI',
   subtitle: 'PROJECTS',
   icon: {
     type: 'svg',
@@ -88,13 +91,13 @@ export const figmaProjects: ProjectCategory = {
   ],
 };
 
-export const vectorProjects: ProjectCategory = {
-  id: 'vector',
-  title: 'VECTOR',
+export const graphicDesignProjects: ProjectCategory = {
+  id: 'graphic-design',
+  title: 'GRAPHIC DESIGN',
   subtitle: 'PROJECTS',
   icon: {
     type: 'text',
-    content: 'Ai',
+    content: '✎',
   },
   gradient: 'linear-gradient(135deg, #330000 0%, #FF9A00 100%)',
   seoKeywords: [
@@ -106,6 +109,12 @@ export const vectorProjects: ProjectCategory = {
     'crypto logo',
     'NFT art',
     'pixel art',
+    'Adobe Photoshop',
+    'illustration',
+    'vintage map design',
+    't-shirt design',
+    'book illustration',
+    'digital illustration',
   ],
   projects: [
     {
@@ -129,37 +138,15 @@ export const vectorProjects: ProjectCategory = {
       ],
     },
     {
-      id: 'pixel-rug-nft',
-      title: 'Pixel rug NFT project',
+      id: 'tshirt-kaft',
+      title: 'T-shirt designs for Kaft',
       description: [
-        'A series of 1000 rugs in the style of Pixel art, drawn one by one. The client turned the raw files into NFTs which are currently available on the blockchain.',
+        'Over 20 designs for a local t-shirt store with puns, funny wordplays of band names, sarcastic use of pop culture and contemporary memes. Some personal favorites consisted of Linkedin Park, Rage against the vending machine and the Sigma man.',
       ],
       images: [
-        { placeholder: 'Pixel Rug Collection Preview', alt: 'Pixel rug NFT collection', src: '/pixelrug.png' },
+        { placeholder: 'T-shirt Design Examples', alt: 'T-shirt designs with puns and wordplay', src: '/tshirts.png' },
       ],
     },
-  ],
-};
-
-export const pixelProjects: ProjectCategory = {
-  id: 'pixel',
-  title: 'PIXEL',
-  subtitle: 'PROJECTS',
-  icon: {
-    type: 'text',
-    content: 'Ps',
-  },
-  gradient: 'linear-gradient(135deg, #001d3d 0%, #0077b6 100%)',
-  seoKeywords: [
-    'pixel art',
-    'Adobe Photoshop',
-    'illustration',
-    'vintage map design',
-    't-shirt design',
-    'book illustration',
-    'digital illustration',
-  ],
-  projects: [
     {
       id: 'married-life',
       title: 'Married life with Seemore and Dolles',
@@ -172,16 +159,6 @@ export const pixelProjects: ProjectCategory = {
     },
 
     {
-      id: 'tshirt-kaft',
-      title: 'T-shirt designs for Kaft',
-      description: [
-        'Over 20 designs for a local t-shirt store with puns, funny wordplays of band names, sarcastic use of pop culture and contemporary memes. Some personal favorites consisted of Linkedin Park, Rage against the vending machine and the Sigma man.',
-      ],
-      images: [
-        { placeholder: 'T-shirt Design Examples', alt: 'T-shirt designs with puns and wordplay', src: '/tshirts.png' },
-      ],
-    },
-    {
       id: 'mission-bay',
       title: 'Mission Bay Vintage map',
       description: [
@@ -191,7 +168,16 @@ export const pixelProjects: ProjectCategory = {
         { placeholder: 'Mission Bay Vintage Map', alt: 'Vintage style Mission Bay Park map', src: '/map.png' },
       ],
     },
-
+    {
+      id: 'pixel-rug-nft',
+      title: 'Pixel rug NFT project',
+      description: [
+        'A series of 1000 rugs in the style of Pixel art, drawn one by one. The client turned the raw files into NFTs which are currently available on the blockchain.',
+      ],
+      images: [
+        { placeholder: 'Pixel Rug Collection Preview', alt: 'Pixel rug NFT collection', src: '/pixelrug.png' },
+      ],
+    },
   ],
 };
 
@@ -244,4 +230,4 @@ export const movieProjects: ProjectCategory = {
   ],
 };
 
-export const allProjects = [figmaProjects, vectorProjects, pixelProjects, movieProjects];
+export const allProjects = [uiProjects, graphicDesignProjects, movieProjects];

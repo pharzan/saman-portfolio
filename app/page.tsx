@@ -100,39 +100,30 @@ export default function Home() {
       {/* Circular Navigation */}
       <div className="circular-nav">
         <a
-          href="/figma"
+          href="/ai-videos"
           className="nav-circle nav-circle-top"
-          title="Figma Projects"
+          title="AI Video Projects"
         >
-          <div className="circle-icon">
-            <svg width="40" height="40" viewBox="0 0 38 57" fill="none">
-              <path
-                d="M19 28.5L0 47.5V57L19 38L38 57V47.5L19 28.5Z"
-                fill="currentColor"
-              />
-              <circle cx="9.5" cy="9.5" r="9.5" fill="currentColor" />
-              <circle cx="28.5" cy="9.5" r="9.5" fill="currentColor" />
-            </svg>
-          </div>
-          <span className="circle-label">Figma</span>
+          <div className="circle-icon">✦</div>
+          <span className="circle-label">AI Videos</span>
         </a>
 
         <a
-          href="/vector"
+          href="/ui"
           className="nav-circle nav-circle-left"
-          title="Vector Projects"
+          title="UI Projects"
         >
-          <div className="circle-icon">Ai</div>
-          <span className="circle-label">Vector</span>
+          <div className="circle-icon">UI</div>
+          <span className="circle-label">UI</span>
         </a>
 
         <a
-          href="/pixel"
+          href="/graphic-design"
           className="nav-circle nav-circle-right"
-          title="Pixel Projects"
+          title="Graphic Design Projects"
         >
-          <div className="circle-icon">Ps</div>
-          <span className="circle-label">Pixel</span>
+          <div className="circle-icon">✎</div>
+          <span className="circle-label">Graphic Design</span>
         </a>
 
         <a
@@ -161,9 +152,7 @@ export default function Home() {
         </h1>
         <div className="hero-divider"></div>
         <div className="hero-roles">
-          <span className="role">UI/UX DEVELOPER</span>
-          <span className="role-separator">•</span>
-          <span className="role">GRAPHIC DESIGNER</span>
+          <span className="role">VISUAL DESIGNER / STORYTELLER</span>
         </div>
         <div className="hero-description">
           Creating digital experiences through innovative design
