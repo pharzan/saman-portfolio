@@ -1,6 +1,7 @@
 'use client';
 
 import { useEffect, useRef, useState } from 'react';
+import { flushSync } from 'react-dom';
 import PageHeader from '@/components/PageHeader';
 
 const INTRO_SESSION_KEY = 'saman-ai-video-intro-seen';
@@ -28,7 +29,7 @@ const videos = [
   },
 ];
 
-type IntroPhase = 'checking' | 'playing' | 'leaving' | 'hidden';
+type IntroPhase = 'checking' | 'awaiting' | 'playing' | 'leaving' | 'hidden';
 
 export default function AiVideoExperience() {
   const [introPhase, setIntroPhase] = useState<IntroPhase>('checking');
@@ -51,19 +52,8 @@ export default function AiVideoExperience() {
     }
 
     sessionStorage.setItem(INTRO_SESSION_KEY, 'true');
-    setIntroPhase('playing');
+    setIntroPhase('awaiting');
   }, []);
-
-  useEffect(() => {
-    if (introPhase !== 'playing') return;
-    const video = introVideo.current;
-    if (!video) return;
-
-    video.currentTime = 0;
-    void video.play().catch(() => {
-      // Muted autoplay is widely supported; the skip control remains available if blocked.
-    });
-  }, [introPhase]);
 
   useEffect(() => {
     return () => {
@@ -83,10 +73,23 @@ export default function AiVideoExperience() {
     transitionTimer.current = setTimeout(() => setIntroPhase('hidden'), 900);
   };
 
+  const playIntroWithSound = () => {
+    if (transitionTimer.current) clearTimeout(transitionTimer.current);
+
+    const video = introVideo.current;
+    if (!video) return;
+
+    video.currentTime = 0;
+    video.muted = false;
+    setIntroPhase('playing');
+    void video.play().catch(() => setIntroPhase('awaiting'));
+  };
+
   const replayIntro = () => {
     if (transitionTimer.current) clearTimeout(transitionTimer.current);
     galleryVideos.current.forEach((video) => video?.pause());
-    setIntroPhase('playing');
+    flushSync(() => setIntroPhase('awaiting'));
+    playIntroWithSound();
   };
 
   const handleGalleryPlay = (activeIndex: number) => {
@@ -106,13 +109,19 @@ export default function AiVideoExperience() {
               ref={introVideo}
               className="ai-intro-video"
               src="/ai-videos/entrance.mp4"
-              autoPlay
-              muted
               playsInline
               preload="auto"
               onEnded={finishIntro}
               aria-label="A character falls into a spotlight, stands, and walks away"
             />
+          )}
+          {introPhase === 'awaiting' && (
+            <div className="ai-intro-start">
+              <button type="button" onClick={playIntroWithSound}>
+                Play intro with sound
+              </button>
+              <span>10 seconds</span>
+            </div>
           )}
           {introPhase !== 'checking' && (
             <button className="skip-intro-button" type="button" onClick={finishIntro}>
@@ -124,7 +133,7 @@ export default function AiVideoExperience() {
 
       <div
         className={`ai-gallery-content ${introPhase === 'leaving' || introPhase === 'hidden' ? 'ai-gallery-visible' : ''}`}
-        aria-hidden={introPhase === 'checking' || introPhase === 'playing'}
+        aria-hidden={introPhase !== 'leaving' && introPhase !== 'hidden'}
       >
         <div className="container">
           <PageHeader
